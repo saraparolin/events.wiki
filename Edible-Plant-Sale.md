@@ -1,5 +1,3 @@
-## Tilth Alliance's Edible Plant Sale
-  
 The **[Edible Plant Sale (EPS)](www.tilthplantsale.org)** is traditionally held in the first full weekend of May at Meridian Park in Wallingford. EPS serves as Tilth's largest fundraiser, and around 3,000 attendees purchase plants at the sale. EPS has become known as a springtime tradition.
   
 In addition to the plants, EPS also traditionally includes a vendor marketplace featuring local businesses and organizations. Vendors can be a great source of revenue, as well as provide food, merchandise, and other activities for attendees.
