@@ -52,7 +52,9 @@ Brainstorm a list of potential vendors with the EPS planning group. This will pr
   
 Before performing outreach, [create a vendor application in Wufoo](http://wufoo.com). Reference past EPS vendor forms, but update any necessary information. This form collects all vendor contact information, as well as the up front payments. Include the link to this form in outreach emails.
   
-From the brainstorm of possible vendors, prioritize which groups to reach out to first. Which vendors are must-haves? Then, email these vendors to gauge interest. **Tip: Refer to past outreach emails in Salesforce, such as ones sent to Burnt Ridge Nursery.**
+From the brainstorm of possible vendors, prioritize which groups to reach out to first. Which vendors are must-haves? Then, email these vendors to gauge interest. 
+  
+_Tip: Refer to past outreach emails in Salesforce, such as ones sent to Burnt Ridge Nursery._
   
 Use a spreadsheet to track outreach progress as vendors respond. Remind vendors to confirm by completing the vendor application. Vending on Friday evening during the Early Bird Sale is optional.
   
