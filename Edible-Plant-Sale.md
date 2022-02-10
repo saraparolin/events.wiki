@@ -86,7 +86,7 @@ _(Complete in February-March)_
 Reference past equipment orders to get a general idea of EPS needs. Depending on the layout of the sale, update the equipment needs and make a list of what is needed from each vendor. Use this list to request cost estimates from each vendor before placing the order.
   
 Here is a general list of EPS equipment:
- * Tables, canopies, and poles used for overhead signage (Grand Event Rentals)
+ * Tables, canopies, chairs, and poles for overhead signage (Grand Event Rentals)
  * Carts for plant receiving (Aurora Rents)
  * Ramps for the steps at Meridian Park (Access Medical Equipment Co.)
  * No Parking signs and pedestrian barricades (National Barricade)
@@ -94,4 +94,4 @@ Here is a general list of EPS equipment:
   
 After receiving cost estimates, confirm with the Development Director that purchases can be made. Then place the orders with each vendor.
   
-### 
+# To be continued...
