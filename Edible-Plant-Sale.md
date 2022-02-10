@@ -4,7 +4,7 @@ In addition to the plants, EPS also traditionally includes a vendor marketplace 
   
 The following sections describe key tasks for planning this event. General deadlines are provided for each task section.
   
-## Confirm the Event Dates
+## Event Dates
 _(Complete in January or earlier)_
   
 Again, this event is traditionally held in the first full weekend of May. This would include Friday evening, all day Saturday, and all day Sunday. Setup will generally begin on the preceding Tuesday, and plant receiving on the preceding Wednesday. 
@@ -16,7 +16,7 @@ There are a few preliminary steps to take before confirming the event date:
   
 Done! The event dates are now confirmed. 
   
-## Discuss Early Bird Details
+## Early Bird Sale
 _(Complete in January or February)_
   
 The Early Bird Sale is a ticketed event held on Friday evening, typically from 5:00-7:00pm. Attendees can purchase Early Bird tickets in advance to gain early access to the sale.
@@ -28,7 +28,7 @@ The following questions should be discussed with the EPS planning team:
   
 With the planning team, confirm the time and details of the Early Bird Sale. Will this take place between 5:00-7:00pm on Friday? Will volunteers gain free access to the Early Bird Sale? How will these tickets be promoted?
   
-## Plan the Vendor Marketplace
+## Vendor Marketplace
 _(Complete in February)_
   
 The Vendor Marketplace traditionally includes 10-15 vendor booths hosted by local businesses and organizations. There are two types of booths: vendor booths and outreach booths. Vendor booths can sell food, plants, or any other merchandise. Outreach booths do not make any sales.
@@ -64,7 +64,7 @@ Vendor equipment is detailed in the application. Vendors will be provided one 8 
   
 As vendors complete the application, send follow-up information about setting up at the event. Vendors can typically start setting on Friday afternoon before the Early Bird Sale, or early on Saturday morning before the sale begins. 
   
-## Finalize Volunteer Roles
+## Volunteer Roles
 _(Complete in February)_
   
 Volunteers play a huge role in the Plant Sale, from receiving the plant deliveries to cashiering. Reference old volunteer spreadsheets in the shared drive; that will provide a good starting place. 
@@ -73,7 +73,7 @@ Depending on the date and setup of the sale, alter the volunteer roles and shift
   
 There are typically volunteer trainings held on Zoom leading up to the event. Written instructions for the more involved volunteer roles, like cashiering and ticket writing, are also useful.
   
-## Create Staff Schedule
+## Staff Schedule
 _(Complete in February)_
   
 The sale is an all-hands-on-deck event for Tilth. All staff are expected to participate. Reference staff schedules from previous years to draft a list of staff roles and shifts. Typically, staff act as Leads and manage a group of volunteers during their shift. Lead positions may include Checkout Lead, Entry Lead, and Plant Lead.
