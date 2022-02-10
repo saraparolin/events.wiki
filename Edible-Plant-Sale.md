@@ -12,7 +12,7 @@ Again, this event is traditionally held in the first full weekend of May. This w
 There are a few preliminary steps to take before confirming the event date: 
  1. Consult with the EPS planning team to reach a mutual agreement.
  2. [Apply for a Park Use Permit.](https://www.seattle.gov/parks/reserve/outdoor-event-permits) This city permit grants Tilth permission to host the event at Meridian Park and reserves the park for the chosen dates.
- 3. When the city confirms the event date, create an Outlook calendar hold for the sale, including pre-event setup days. Invite all staff as attendees.
+ 3. When the city confirms the event date, create an Outlook calendar hold for the sale, including pre-event setup days. Invite all staff as attendees. Ask all staff to get in touch if their schedule conflicts.
   
 Done! The event dates are now confirmed. 
   
@@ -29,7 +29,7 @@ The following questions should be discussed with the EPS planning team:
 With the planning team, confirm the time and details of the Early Bird Sale. Will this take place between 5:00-7:00pm on Friday? Will volunteers gain free access to the Early Bird Sale? How will these tickets be promoted?
   
 ### Plan the Vendor Marketplace
-_(Complete in January or February)_
+_(Complete in February)_
   
 The Vendor Marketplace traditionally includes 10-15 vendor booths hosted by local businesses and organizations. There are two types of booths: vendor booths and outreach booths. Vendor booths can sell food, plants, or any other merchandise. Outreach booths do not make any sales.
   
@@ -44,6 +44,8 @@ Vendor fees result in increased EPS revenue. In past years we have used the foll
  * Vendor booths: $50 fee up front to reserve a booth + 15% of total event revenue (to be paid after the event)
  * Outreach booths: $75 fee up front to reserve a booth
   
+In the shared drive there should be vendor fee forms from previous years to reference. Typically this is a written agreement that the vendor will owe Tilth Alliance 15% of event revenue after the last day of the sale. Vendors should sign this form and use it to calculate the total amount owed.
+  
 **Vendor Outreach**
   
 Brainstorm a list of potential vendors with the EPS planning group. This will provide more than enough ideas to start with.
@@ -52,10 +54,30 @@ Before performing outreach, [create a vendor application in Wufoo](http://wufoo.
   
 From the brainstorm of possible vendors, prioritize which groups to reach out to first. Which vendors are must-haves? Then, email these vendors to gauge interest. **Tip: Refer to past outreach emails in Salesforce, such as ones sent to Burnt Ridge Nursery.**
   
-Use a spreadsheet to track outreach progress as vendors respond. Remind vendors to confirm by completing the vendor application.
+Use a spreadsheet to track outreach progress as vendors respond. Remind vendors to confirm by completing the vendor application. Vending on Friday evening during the Early Bird Sale is optional.
   
 **Setup Logistics**
   
 Vendor equipment is detailed in the application. Vendors will be provided one 8 ft. table and one chair, but are responsible for bringing a canopy. Vendors have the option to add on additional chairs and tables in the application.
   
-As vendors complete the application, send follow-up information about setting up at the event. Vendors can start setting up  
+As vendors complete the application, send follow-up information about setting up at the event. Vendors can typically start setting on Friday afternoon before the Early Bird Sale, or early on Saturday morning before the sale begins. 
+  
+### Finalize Volunteer Roles
+_(Complete in February)_
+  
+Volunteers play a huge role in the Plant Sale, from receiving the plant deliveries to cashiering. Reference old volunteer spreadsheets in the shared drive; that will provide a good starting place. 
+  
+Depending on the date and setup of the sale, alter the volunteer roles and shifts accordingly. Consult with members of the EPS planning group to ensure all plant and shopper needs would be covered. When volunteer shifts are finalized, work with the Community Engagement Manager to begin outreach. Aim to have the volunteer shifts posted on the website by mid-March.
+  
+There are typically volunteer trainings held on Zoom leading up to the event. Written instructions for the more involved volunteer roles, like cashiering and ticket writing, are also useful.
+  
+### Create Staff Schedule
+_(Complete in February)_
+  
+The sale is an all-hands-on-deck event for Tilth. All staff are expected to participate. Reference staff schedules from previous years to draft a list of staff roles and shifts. Typically, staff act as Leads and manage a group of volunteers during their shift. Lead positions may include Checkout Lead, Entry Lead, and Plant Lead.
+  
+Contact staff members to fill each Staff Lead shift. Plan to hold at least one staff training before the event, and create written instructions for each role.
+  
+### Equipment
+_(Complete in February-March)_
+  
