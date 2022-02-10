@@ -1,0 +1,3 @@
+Farm Fest is a community building event located at Rainier Beach Urban Farm and Wetlands. Farm Fest is a celebration of the Rainier Beach neighborhood, and typically features live performances by local artists, hands-on nature activities, and cooking demonstrations.
+
+# To be continued...
