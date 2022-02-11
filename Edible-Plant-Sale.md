@@ -31,7 +31,7 @@ With the planning team, confirm the time and details of the Early Bird Sale. Wil
 ## Vendor Marketplace
 _(Complete in February)_
   
-The Vendor Marketplace traditionally includes 10-15 vendor booths hosted by local businesses and organizations. There are two types of booths: vendor booths and outreach booths. Vendor booths can sell food, plants, or any other merchandise. Outreach booths do not make any sales.
+The Vendor Marketplace traditionally includes 10-15 vendor booths hosted by local businesses and organizations. There are two types of booths: vendor booths and outreach booths. Vendor booths can sell food, plants, or any other merchandise. Outreach booths do not make any sales. In the past Tilth programs, like the Farm Stand and Youth and Families Program, have hosted vendor or outreach booths.
   
 There are three main topics to consider for the Vendor Marketplace:
  1. Vendor fees
@@ -94,4 +94,8 @@ Here is a general list of EPS equipment:
   
 After receiving cost estimates, confirm with the Development Director that purchases can be made. Then place the orders with each vendor.
   
+## Supplies
+_(Complete in March)_
+  
+
 # To be continued...
