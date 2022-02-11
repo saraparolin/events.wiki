@@ -97,5 +97,8 @@ After receiving cost estimates, confirm with the Development Director that purch
 ## Supplies
 _(Complete in March)_
   
-
+There are EPS supplies stored in the Tilth office. Reference packing lists from previous years and update as needed. Discuss the packing list with the planning group and, if additional supplies are needed, research supply costs and make a shopping list. Ask for approval before making any purchases. 
+  
+Some supplies should be tested in advance. The walkie talkies and iPads are necessary for on-site communication and cashiering. Charge and test these supplies in advance to ensure they work. Typically the Square Point of Sale app is used on the iPads for cashiering. Ensure the iPads are updated and Square runs properly.
+  
 # To be continued...
