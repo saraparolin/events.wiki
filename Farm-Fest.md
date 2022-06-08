@@ -1,4 +1,4 @@
-**(Farm Fest[https://tilthalliance.org/event/farm-fest/])** is a community building event located at Rainier Beach Urban Farm and Wetlands. Farm Fest is a celebration of local agriculture and the Rainier Beach neighborhood. It typically features live performances by local artists, hands-on nature activities, and cooking demonstrations.
+**[Farm Fest](https://tilthalliance.org/event/farm-fest/)** is a community building event located at Rainier Beach Urban Farm and Wetlands. Farm Fest is a celebration of local agriculture and the Rainier Beach neighborhood. It typically features live performances by local artists, hands-on nature activities, and cooking demonstrations.
 
 Since 2021 Farm Fest has been co-hosted with Friends of RBUFW, Farm to Table, and Union Cultural Center.
 
@@ -21,4 +21,4 @@ _(Complete in May or earlier)_
   
 Early in the planning process, discuss how the event will be spread around the farm. How has the farm changed since last year's event? Are there new activity zones that should be included? These are questions to discuss with the planning team.
    
-###To be continued...
+### To be continued...
