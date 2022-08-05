@@ -14,7 +14,7 @@ Again, this event is traditionally held in the first full weekend of May. This w
 There are a few preliminary steps to take before confirming the event date: 
  1. Consult with the EPS planning team to reach a mutual agreement.
  2. [Apply for a Park Use Permit.](https://www.seattle.gov/parks/reserve/outdoor-event-permits) This city permit grants Tilth permission to host the event at Meridian Park and reserves the park for the chosen dates.
- 3. Communicate with the City to provide necessary insurance documents. Ask to submit a Fee Reduction Request, which could waive park rental fees and reduce the standard 10% gross revenue fee that is owed to Parks. In past years, Parks has agreed to reduce the gross revenue fee to 2%.
+ 3. After the City confirms the dates, provide them with the necessary insurance documents. Ask to submit a Fee Reduction Request, which could waive park rental fees and reduce the standard 10% gross revenue fee that is owed to Parks. In past years, Parks has agreed to reduce the gross revenue fee to 2%.
  4. When the city confirms the event date, create an Outlook calendar hold for the sale, including pre-event setup days. Invite all staff as attendees. Ask all staff to get in touch if their schedule conflicts.
   
 Done! The event dates are now confirmed. 
