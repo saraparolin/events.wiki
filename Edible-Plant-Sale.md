@@ -1,8 +1,8 @@
-The **[Edible Plant Sale (EPS)](www.tilthplantsale.org)** is traditionally held in the first full weekend of May at Meridian Park in Wallingford. EPS serves as Tilth's largest fundraiser, and around 3,000 attendees purchase plants at the sale. EPS has become known as a springtime tradition.
+The **Edible Plant Sale (EPS)** is traditionally held in the first full weekend of May at Meridian Park in Wallingford. EPS serves as Tilth's largest fundraiser, and around 3,000 attendees purchase plants at the sale. EPS has become known as a springtime tradition.
   
 In addition to the plants, EPS also traditionally includes a vendor marketplace featuring local businesses and organizations. Vendors can be a great source of revenue, as well as provide food, merchandise, and other activities for attendees.
   
-The following sections describe key tasks for planning this event. General deadlines are provided for each task section.
+The following sections describe key tasks for planning this event. General deadlines are provided for each task section. **This is not an exhaustive list. **
   
 ## Event Dates
 _(Complete in January or earlier)_
@@ -15,6 +15,11 @@ There are a few preliminary steps to take before confirming the event date:
  3. When the city confirms the event date, create an Outlook calendar hold for the sale, including pre-event setup days. Invite all staff as attendees. Ask all staff to get in touch if their schedule conflicts.
   
 Done! The event dates are now confirmed. 
+  
+## Plant List
+_(Begin in January or earlier; Ongoing)_
+  
+The plant list is a huge project that is predominantly handled by the Garden Hotline team. They will work to create a plant order that's based on previous event sale trends and growers' offerings. Ask for updates and support the Garden Hotline staff as needed to complete the plant order list.
   
 ## Early Bird Sale
 _(Complete in January or February)_
@@ -67,18 +72,22 @@ As vendors complete the application, send follow-up information about setting up
 ## Volunteer Roles
 _(Complete in February)_
   
-Volunteers play a huge role in the Plant Sale, from receiving the plant deliveries to cashiering. Reference old volunteer spreadsheets in the shared drive; that will provide a good starting place. 
+Volunteers play a huge role in the Plant Sale, from receiving the plant deliveries to cashiering and everything in between. Reference old volunteer spreadsheets in the shared drive; that will provide a good starting place. 
   
-Depending on the date and setup of the sale, alter the volunteer roles and shifts accordingly. Consult with members of the EPS planning group to ensure all plant and shopper needs would be covered. When volunteer shifts are finalized, work with the Community Engagement Manager to begin outreach. Aim to have the volunteer shifts posted on the website by mid-March.
+Depending on the date and structure of the sale, alter the volunteer roles and shifts accordingly. Consult with members of the EPS planning group to ensure all plant and shopper needs would be covered. When volunteer shifts are finalized, enter the roles and shifts into Salesforce as volunteer opportunities. Then you can embed the opportunities on the Tilth Alliance website and begin recruitment. Aim to have the volunteer shifts posted on the website by mid-March, if not earlier.
   
-There are typically volunteer trainings held on Zoom leading up to the event. Written instructions for the more involved volunteer roles, like cashiering and ticket writing, are also useful.
+**Volunteer Trainings**
+  
+There are typically a few volunteer trainings held on Zoom leading up to the event. Schedule these on different days and times for maximum volunteer accessibility. Each training would include an overview of the sale structure and highlight the responsibilities of most volunteer positions. You could also pre-record a short video that describes the structure of the sale and general volunteer tips (what to bring, where to park, etc.).
+  
+More involved roles like plant receiving, plant selling, ticket writing and cashiering should receive thorough explanations (if not separate, more in-depth trainings). Volunteers in these positions should be required to attend a training. Written instructions for these more involved roles would also be helpful; make these available to volunteers through direct emails or the website.
   
 ## Staff Schedule
 _(Complete in February)_
   
 The sale is an all-hands-on-deck event for Tilth. All staff are expected to participate. Reference staff schedules from previous years to draft a list of staff roles and shifts. Typically, staff act as Leads and manage a group of volunteers during their shift. Lead positions may include Checkout Lead, Entry Lead, and Plant Lead.
   
-Contact staff members to fill each Staff Lead shift. Plan to hold at least one staff training before the event, and create written instructions for each role.
+Contact staff members to fill each Staff Lead shift. Plan to hold at least one staff training before the event, and create written instructions for each role. The staff training can follow a similar format as the volunteer training, including a brief overview of the sale structure as well as detailed role explanations.
   
 ## Equipment
 _(Complete in February-March)_
@@ -99,6 +108,5 @@ _(Complete in March)_
   
 There are EPS supplies stored in the Tilth office. Reference packing lists from previous years and update as needed. Discuss the packing list with the planning group and, if additional supplies are needed, research supply costs and make a shopping list. Ask for approval before making any purchases. 
   
-Some supplies should be tested in advance. The walkie talkies and iPads are necessary for on-site communication and cashiering. Charge and test these supplies in advance to ensure they work. Typically the Square Point of Sale app is used on the iPads for cashiering. Ensure the iPads are updated and Square runs properly.
+Some supplies should be tested in advance. The walkie talkies and iPads are necessary for on-site communication and cashiering. Charge and test these supplies in advance to ensure they work. Typically the Square Point of Sale app is used on the iPads for cashiering. Ensure the iPads are updated and the Square app and card readers run properly.
   
-# To be continued...
