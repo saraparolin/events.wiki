@@ -1,1 +1,1 @@
-To request editing access to this page, [contact Sara](mailto:saraparolin@gmail.com).
+Happy event planning!
