@@ -39,4 +39,4 @@ Discuss what activities should be featured in the event. If necessary, create a 
 ## Logistics
 _(Begin in June; Ongoing)_
   
-Farm Fest logistics can include equipment, volunteer roles, staff roles, supplies, and more. Many of the suggestions on the [Edible Plant Sale](https://github.com/saraparolin/events/wiki/Edible-Plant-Sale) page will apply to Farm Fest as well. But, unlike EPS, Farm Fest does not typically require extensive volunteer or staff trainings. Instead, brief written instructions can generally be provided. Most other instruction will take place on-site during the event.
+Farm Fest logistics can include equipment, volunteer roles, staff roles, supplies, and more. Many of the suggestions on the [Edible Plant Sale](https://github.com/saraparolin/events/wiki/Edible-Plant-Sale) page will apply to Farm Fest as well. But, unlike EPS, Farm Fest does not typically require extensive volunteer or staff trainings. Instead, brief written instructions can generally be provided. Most instruction will take place on-site during the event.
