@@ -2,7 +2,9 @@ The **Edible Plant Sale (EPS)** is traditionally held in the first full weekend 
   
 In addition to the plants, EPS also traditionally includes a vendor marketplace featuring local businesses and organizations. Vendors can be a great source of revenue, as well as provide food, merchandise, and other activities for attendees.
   
-The following sections describe key tasks for planning this event. General deadlines are provided for each task section. **This is not an exhaustive list.**
+The following sections describe key tasks for planning this event. General deadlines are provided for each task section. 
+  
+**This is not an exhaustive list.**
   
 ## Event Dates
 _(Complete in January or earlier)_
